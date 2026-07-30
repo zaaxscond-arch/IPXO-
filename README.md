@@ -40,3 +40,13 @@
 
 ```bash
 curl -sL https://raw.githubusercontent.com/zaax/IPXO/main/install.sh | bash
+
+# Clone repository
+git clone https://github.com/zaax/IPXO.git
+cd IPXO
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run
+python ipxo.py
