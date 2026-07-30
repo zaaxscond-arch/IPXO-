@@ -1,0 +1,8 @@
+# IPXO HISTORY LOG
+# Format: [Waktu] IP: xxx | Proxy: xxx
+# ==========================================
+[2026-07-30 20:15:30] IP: 103.123.45.67 | Proxy: http://proxy1.com:8080
+[2026-07-30 20:20:15] IP: 202.67.89.10 | Proxy: http://proxy2.com:8080
+[2026-07-30 20:25:45] IP: 36.78.90.12 | Proxy: socks5://proxy3.com:1080
+[2026-07-30 20:30:00] IP: 114.56.78.90 | Proxy: http://proxy4.com:8080
+[2026-07-30 20:35:20] IP: 180.23.45.67 | Proxy: http://proxy5.com:8080
