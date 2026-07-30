@@ -1,0 +1,8 @@
+{
+    "dev": "zaax",
+    "auto_change": false,
+    "change_interval": 60,
+    "random_mode": true,
+    "proxy_file": "proxies.txt",
+    "check_ip_interval": 10
+}
